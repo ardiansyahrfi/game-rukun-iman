@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Level 2 - Pilih Perilaku Baik</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-level1">
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="game-header">
+    <button class="icon-btn" onclick="history.back()">⬅️</button>
+    <h1>Level 2 · Pilih Perilaku Baik</h1>
+    <span></span>
+  </header>
+
+  <!-- GAME CARD -->
+  <section class="game-card">
+
+    <p class="progress">
+      Soal <strong><span id="current">1</span></strong> dari 3
+    </p>
+
+    <p class="question" id="questionText"></p>
+
+    <div class="options" id="optionsBox"></div>
+
+    <p id="feedback" class="feedback"></p>
+
+    <button id="retryBtn" class="retry-btn" onclick="retryQuestion()" hidden>
+      🔄 Ulangi Soal
+    </button>
+
+    <div id="finishBox" class="finish-box" hidden>
+      <button onclick="goHome()">🏠 Ke Menu</button>
+      <button onclick="goLevel3()">➡️ Lanjut Level 3</button>
+    </div>
+
+  </section>
+
+</div>
+
+<script src="level2.js"></script>
+</body>
+</html>

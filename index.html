@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Rukun Iman</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page-home">
+<div class="app">
+
+  <!-- HERO -->
+  <section class="hero-card">
+    <span class="badge">🎮 Game untuk Anak</span>
+
+    <h2 class="hero-title">
+      Yuk main <span class="blue">Game Rukun Iman</span><br>
+      biar makin <span class="orange">paham</span> dan
+      <span class="green">semangat</span> 💚
+    </h2>
+
+    <p class="hero-desc">
+      Setiap game dibuat seru dan bertahap.
+      Mainkan dari awal, kumpulkan poin, dan
+      jadilah anak yang beriman 🌟
+    </p>
+  </section>
+
+  <section class="info-card">
+    👉 Ketuk game secara berurutan untuk membuka level selanjutnya.
+  </section>
+
+  <!-- GAME LIST -->
+  <section class="game-list">
+
+    <!-- GAME 1 -->
+    <div class="game-item">
+      <div class="game-title">
+        <span class="number">1</span>
+        <strong>Tebak Gambar</strong>
+      </div>
+
+      <span class="tag green">Mengenali konsep iman</span>
+
+      <p class="desc">
+        Perhatikan gambar anak sholat, malaikat,
+        dan Al-Qur’an lalu pilih jawaban yang tepat.
+      </p>
+
+      <button onclick="location.href='level1.html'">
+        ▶️ Mulai Game
+      </button>
+    </div>
+
+    <!-- GAME 2 -->
+    <div class="game-item">
+      <div class="game-title">
+        <span class="number">2</span>
+        <strong>Pilih Perilaku Baik</strong>
+      </div>
+
+      <span class="tag blue">Belajar akhlak & iman</span>
+
+      <p class="desc">
+        Pilih perbuatan terbaik dalam cerita sehari-hari.
+        Setiap pilihan menentukan nilai imanmu.
+      </p>
+
+      <button id="btnLevel2" disabled>
+        🔒 Selesaikan Game 1
+      </button>
+    </div>
+
+    <!-- GAME 3 -->
+    <div class="game-item">
+      <div class="game-title">
+        <span class="number">3</span>
+        <strong>Benar atau Salah</strong>
+      </div>
+
+      <span class="tag orange">Uji pemahaman</span>
+
+      <p class="desc">
+        Jawab pertanyaan tentang malaikat,
+        hari akhir, dan qada qadar.
+      </p>
+
+      <button id="btnLevel3" disabled>
+        🔒 Selesaikan Game 2
+      </button>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    © 2026 Game Edukasi Rukun Iman
+    <br><br>
+    <button onclick="resetProgress()">🔄 Reset Progres</button>
+  </footer>
+
+</div>
+
+<script>
+  const lvl1 = localStorage.getItem("level1Done");
+  const lvl2 = localStorage.getItem("level2Done");
+
+  if (lvl1) {
+    const b2 = document.getElementById("btnLevel2");
+    b2.disabled = false;
+    b2.textContent = "▶️ Mulai Game";
+    b2.onclick = () => location.href = "level2.html";
+  }
+
+  if (lvl2) {
+    const b3 = document.getElementById("btnLevel3");
+    b3.disabled = false;
+    b3.textContent = "▶️ Mulai Game";
+    b3.onclick = () => location.href = "level3.html";
+  }
+
+
+  function resetProgress() {
+    localStorage.clear();
+    location.reload();
+  }
+</script>
+
+</body>
+</html>

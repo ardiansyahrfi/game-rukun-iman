@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Level 1 - Tebak Gambar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+  <body class="page-level1">
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="game-header">
+  <button class="icon-btn" onclick="history.back()">⬅️</button>
+  <h1>Level 1 · Tebak Gambar</h1>
+  <span></span>
+</header>
+
+  <!-- GAME CARD -->
+  <section class="game-card">
+
+    <p class="progress">
+      Soal <strong><span id="current">1</span></strong> dari 3
+    </p>
+
+    <!-- IMAGE -->
+    <div class="image-box">
+      <img id="gameImage" class="game-image" alt="Gambar Soal">
+    </div>
+
+    <!-- QUESTION -->
+    <p class="question">
+      Perhatikan gambar di atas.<br>
+      Gambar tersebut menunjukkan iman kepada apa?
+    </p>
+
+    <!-- OPTIONS -->
+    <div class="options">
+      <button class="option-btn" onclick="checkAnswer(this,'Allah')">
+        Iman kepada Allah
+      </button>
+      <button class="option-btn" onclick="checkAnswer(this,'Malaikat')">
+        Iman kepada Malaikat
+      </button>
+      <button class="option-btn" onclick="checkAnswer(this,'Kitab')">
+        Iman kepada Kitab Allah
+      </button>
+    </div>
+
+  <p id="feedback" class="feedback"></p>
+
+<button id="retryBtn" class="retry-btn" onclick="retryQuestion()" hidden>
+  🔄 Ulangi Soal
+</button>
+
+<div id="finishBox" class="finish-box" hidden>
+  <button id="btnHome" onclick="goHome()">🏠 Ke Menu</button>
+  <button id="btnNext" onclick="goLevel2()">➡️ Lanjut Level 2</button>
+</div>
+
+
+</div>
+
+<script src="app.js"></script>
+  </body>
+
+
+</html>
